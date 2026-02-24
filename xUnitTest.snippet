@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<CodeSnippet Format="1.0.0">
+  <Header>
+    <Title>xUnitTestMethod</Title>
+    <Shortcut>fact</Shortcut>
+    <Description>Creates an xUnit test method</Description>
+    <Author>Aymen Chabbah</Author>
+    <SnippetTypes>
+      <SnippetType>Expansion</SnippetType>
+    </SnippetTypes>
+  </Header>
+  <Snippet>
+    <Declarations>
+      <Literal>
+        <ID>TestName</ID>
+        <ToolTip>Name of the test method</ToolTip>
+        <Default>MyTest</Default>
+      </Literal>
+    </Declarations>
+    <Code Language="csharp">
+      <![CDATA[
+[Fact]
+public void $TestName$()
+{
+    // Arrange
+
+    // Act
+
+    // Assert
+}
+]]>
+    </Code>
+  </Snippet>
+</CodeSnippet>

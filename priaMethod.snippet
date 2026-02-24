@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2026/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header>
+      <Title>Private Async Method</Title>
+      <Shortcut>mpria</Shortcut>
+      <Description>Creates a private async method returning Task.</Description>
+      <Author>Aymen Chabbah</Author>
+    </Header>
+    <Snippet>
+      <Declarations>
+        <Literal>
+          <ID>returnType</ID>
+          <Default>Task</Default>
+        </Literal>
+        <Literal>
+          <ID>methodName</ID>
+          <Default>MyAsyncMethod</Default>
+        </Literal>
+          <Literal>
+          <ID>parameters</ID>
+          <Default></Default>
+        </Literal>
+      </Declarations>
+      <Code Language="CSharp"><![CDATA[
+private async $returnType$ $methodName$($parameters$)
+{
+    $end$
+}
+]]></Code>
+    </Snippet>
+  </CodeSnippet>
+</CodeSnippets>

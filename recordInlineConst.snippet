@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2026/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header>
+      <Title>Public Record</Title>
+      <Shortcut>recordi</Shortcut>
+      <Description>Creates a positional record.</Description>
+      <Author>Aymen Chabbah</Author>
+    </Header>
+    <Snippet>
+      <Declarations>
+        <Literal>
+          <ID>recordName</ID>
+          <ToolTip>Record name</ToolTip>
+          <Default>MyRecord</Default>
+        </Literal>
+        <Literal>
+          <ID>parameters</ID>
+          <ToolTip>Constructor parameters</ToolTip>
+          <Default>string Id</Default>
+        </Literal>
+      </Declarations>
+      <Code Language="CSharp"><![CDATA[
+internal record $recordName$($parameters$);
+]]></Code>
+    </Snippet>
+  </CodeSnippet>
+</CodeSnippets>
