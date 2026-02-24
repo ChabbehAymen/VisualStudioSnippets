@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<CodeSnippets xmlns="http://schemas.microsoft.com/VisualStudio/2026/CodeSnippet">
+  <CodeSnippet Format="1.0.0">
+    <Header>
+      <Title>Class</Title>
+      <Shortcut>class</Shortcut>
+      <Description>Creates a internal class.</Description>
+      <Author>Aymen Chabbah</Author>
+    </Header>
+    <Snippet>
+      <Declarations>
+        <Literal>
+          <ID>className</ID>
+          <ToolTip>Class name</ToolTip>
+          <Default>MyClass</Default>
+        </Literal>
+        <Literal>
+          <ID>baseType</ID>
+          <ToolTip>Optional base class or interface</ToolTip>
+          <Default></Default>
+        </Literal>
+      </Declarations>
+      <Code Language="CSharp"><![CDATA[
+internal class $className$$baseType$
+{
+    $end$
+}
+]]></Code>
+    </Snippet>
+  </CodeSnippet>
+</CodeSnippets>
